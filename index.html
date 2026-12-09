@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FOODORA | Restaurant</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <a href="#" class="logo">FOOD<span>ORA.</span></a>
+
+  <nav>
+    <a href="#home">Bosh sahifa</a>
+    <a href="#menu">Menyu</a>
+    <a href="#about">Biz haqimizda</a>
+    <a href="#contact">Aloqa</a>
+  </nav>
+
+  <button class="cart-button" id="cartButton">
+    🛒 Savatcha <span id="cartCount">0</span>
+  </button>
+</header>
+
+<section class="hero" id="home">
+  <div class="hero-content">
+    <p class="subtitle">MAZALI TAOMLAR OLAMI</p>
+    <h1>Ta'mni his eting,<br><span>baxtdan zavqlaning.</span></h1>
+    <p>Eng mazali taomlar, yangi mahsulotlar va ajoyib xizmat — barchasi bir joyda!</p>
+    <a href="#menu" class="hero-btn">Menyuni ko'rish →</a>
+  </div>
+</section>
+
+<section class="menu-section" id="menu">
+  <div class="section-title">
+    <p class="subtitle">BIZNING TAOMLAR</p>
+    <h2>Bizning menyu</h2>
+    <p>O'zingiz yoqtirgan taomni tanlang.</p>
+  </div>
+
+  <input
+    type="search"
+    id="searchInput"
+    placeholder="Taom nomini qidiring..."
+  >
+
+  <div class="categories">
+    <button class="category active" data-category="all">Barchasi</button>
+    <button class="category" data-category="burger">Burger</button>
+    <button class="category" data-category="pizza">Pizza</button>
+    <button class="category" data-category="sushi">Sushi</button>
+    <button class="category" data-category="drink">Ichimliklar</button>
+  </div>
+
+  <div class="food-grid" id="foodGrid"></div>
+  <p id="emptyMessage" hidden>Taom topilmadi.</p>
+</section>
+
+<section class="about" id="about">
+  <div>
+    <p class="subtitle">BIZ HAQIMIZDA</p>
+    <h2>Har bir luqmada sifat va mazali ta'm.</h2>
+    <p>
+      FOODORA — sevimli taomlaringizni topishingiz va buyurtma
+      berishingiz mumkin bo'lgan zamonaviy restoran sayti.
+    </p>
+  </div>
+  <img
+    src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=900"
+    alt="Restoran interyeri"
+  >
+</section>
+
+<section class="contact" id="contact">
+  <h2>Biz bilan bog'laning</h2>
+  <p>Manzil: Toshkent, O'zbekiston</p>
+  <p>Telefon: +998 90 123 45 67</p>
+</section>
+
+<footer>
+  <a href="#" class="logo">FOOD<span>ORA.</span></a>
+  <p>© 2026 FOODORA. Barcha huquqlar himoyalangan.</p>
+</footer>
+
+<!-- Savatcha -->
+<div class="cart-modal" id="cartModal">
+  <div class="cart-box">
+    <button class="close" id="closeCart">×</button>
+    <h2>Savatchangiz 🛒</h2>
+    <div id="cartItems"></div>
+    <h3>Jami: <span id="totalPrice">0</span> so'm</h3>
+    <button class="order-btn" id="orderButton">Buyurtma berish</button>
+  </div>
+</div>
+
+<!-- Buyurtma formasi -->
+<div class="order-modal" id="orderModal">
+  <div class="order-box">
+    <button class="close" id="closeOrder">×</button>
+    <h2>Buyurtma berish</h2>
+    <form id="orderForm">
+      <input id="customerName" type="text" placeholder="Ismingiz" required>
+      <input id="customerPhone" type="tel" placeholder="Telefon raqamingiz" required>
+      <textarea id="customerAddress" placeholder="Yetkazib berish manzili" required></textarea>
+      <button type="submit" class="order-btn">Tasdiqlash</button>
+    </form>
+    <p id="orderMessage"></p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
